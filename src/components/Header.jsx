@@ -12,7 +12,7 @@ const Header = () => {
   return (
     <div className='header_banner'>
         <div className='logo'>
-                <img src="public/firstimg.png" alt="" />
+                <img src="/firstimg.png" alt="" />
                 Foodie
         </div>
             

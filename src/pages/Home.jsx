@@ -33,17 +33,17 @@ const Home = () => {
         <h2><FaFire color="#ff5722" size={24} /> Featured Meals</h2>
         <div className="meal-grid">
           <div className="meal-card">
-            <img src="public/pizza.avif" alt="Pizza" />
+            <img src="/pizza.avif" alt="Pizza" />
             <h3>Cheese Pizza</h3>
             <p>$12</p>
           </div>
           <div className="meal-card">
-            <img src="public/burger.jpeg" alt="Burger" />
+            <img src="/burger.jpeg" alt="Burger" />
             <h3>Beef Burger</h3>
             <p>$10</p>
           </div>
           <div className="meal-card">
-            <img src="public/salad.avif" alt="Salad" />
+            <img src="/salad.avif" alt="Salad" />
             <h3>Healthy Salad</h3>
             <p>$8</p>
           </div>
